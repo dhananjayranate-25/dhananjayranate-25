@@ -1,81 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" fill="none">
   <defs>
-    <clipPath id="hclip">
-      <rect x="0" y="0" width="880" height="250" rx="14"/>
+    <clipPath id="wclip">
+      <rect x="0.5" y="0.5" width="879" height="247" rx="20"/>
     </clipPath>
-    <linearGradient id="edge" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#a3e635"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
     </linearGradient>
-    <linearGradient id="term-fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#141418"/>
-      <stop offset="100%" stop-color="#0e0e12"/>
-    </linearGradient>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity="0.06"/>
+    <radialGradient id="soft-mint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#99f6e4" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#99f6e4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="soft-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#bfdbfe" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="soft-lav" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ddd6fe" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ddd6fe" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="subtle-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#94a3b8" fill-opacity="0.18"/>
     </pattern>
   </defs>
 
-  <g clip-path="url(#hclip)">
-    <!-- Matte Carbon Background -->
-    <rect width="880" height="250" fill="#09090b"/>
-    <rect width="880" height="250" fill="url(#dots)"/>
+  <g clip-path="url(#wclip)">
+    <!-- Pure White Minimalist Canvas -->
+    <rect width="880" height="248" fill="#ffffff"/>
+    <rect width="880" height="248" fill="url(#subtle-dots)"/>
 
-    <!-- Editorial Diagonal Accent Slash (Subtle Architectural Shape) -->
-    <polygon points="500,0 880,0 880,250 430,250" fill="#111115"/>
-    <line x1="500" y1="0" x2="430" y2="250" stroke="#27272a" stroke-width="1"/>
+    <!-- Whisper-Soft Drifting Pastel Aurora Orbs -->
+    <circle cx="140" cy="40" r="180" fill="url(#soft-mint)">
+      <animate attributeName="cx" values="140;220;140" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="60" r="190" fill="url(#soft-sky)">
+      <animate attributeName="cx" values="760;680;760" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="440" cy="240" r="170" fill="url(#soft-lav)">
+      <animate attributeName="cy" values="240;205;240" dur="11s" repeatCount="indefinite"/>
+    </circle>
 
-    <!-- Top Hairline Meta Bar -->
-    <line x1="0" y1="40" x2="880" y2="40" stroke="#27272a" stroke-width="1"/>
-    <rect x="34" y="15" width="7" height="7" fill="#a3e635">
-      <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+    <!-- Soft Bottom Gliding Hairline Accent -->
+    <rect x="0" y="245" width="880" height="3" fill="#f1f5f9"/>
+    <rect x="0" y="245" width="220" height="3" rx="1.5" fill="url(#accent)">
+      <animate attributeName="x" values="-220;880" dur="6s" repeatCount="indefinite"/>
     </rect>
-    <text x="49" y="22.5" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.6">PORTFOLIO.INDEX // 2026</text>
-    <text x="846" y="22.5" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#71717a" text-anchor="end" letter-spacing="1">IN · DHANANJAYRANATE-25</text>
+  </g>
 
-    <!-- LEFT: Bold Stacked Editorial Name -->
-    <text x="34" y="112" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="56" font-weight="900" fill="#fafafa" letter-spacing="-2.2">Dhananjay</text>
-    <text x="34" y="166" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="56" font-weight="900" fill="#a1a1aa" letter-spacing="-2.2">Ranate<tspan fill="#a3e635">.</tspan></text>
+  <!-- Crisp Hairline Border -->
+  <rect x="0.75" y="0.75" width="878.5" height="246.5" rx="20" stroke="#e2e8f0" stroke-width="1.5"/>
 
-    <!-- Crisp Tagline -->
-    <line x1="36" y1="190" x2="66" y2="190" stroke="#22d3ee" stroke-width="2.5"/>
-    <text x="78" y="194.5" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#d4d4d8">Crafting logic that breathes.</text>
-    <text x="36" y="218" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#71717a" letter-spacing="0.8">GEN AI  /  AGENTIC AI  /  RAG  /  FULL-STACK</text>
+  <!-- Top Row: Minimal Status Pill & Handle -->
+  <g transform="translate(36, 26)">
+    <rect width="194" height="26" rx="13" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+    <circle cx="14" cy="13" r="3.6" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="25" y="16.8" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#047857">Available for opportunities</text>
+  </g>
+  <text x="844" y="43" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#94a3b8" text-anchor="end">@dhananjayranate-25</text>
 
-    <!-- RIGHT: Live Animated Developer Terminal -->
-    <g transform="translate(504, 62)">
-      <!-- Terminal Outer Frame -->
-      <rect width="342" height="156" rx="10" fill="url(#term-fade)" stroke="#27272a" stroke-width="1.2"/>
-      <!-- Header Bar -->
-      <rect width="342" height="28" rx="10" fill="#18181b"/>
-      <rect y="18" width="342" height="10" fill="#18181b"/>
-      <line x1="0" y1="28" x2="342" y2="28" stroke="#27272a" stroke-width="1"/>
-      <circle cx="16" cy="14" r="4" fill="#ef4444" fill-opacity="0.85"/>
-      <circle cx="30" cy="14" r="4" fill="#f59e0b" fill-opacity="0.85"/>
-      <circle cx="44" cy="14" r="4" fill="#22c55e" fill-opacity="0.85"/>
-      <text x="171" y="17.5" font-family="JetBrains Mono, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="middle">zsh — ~/dhananjay</text>
+  <!-- Centered Apple/Notion Editorial Stack -->
+  <rect x="412" y="70" width="56" height="3.5" rx="1.75" fill="url(#accent)">
+    <animate attributeName="width" values="56;88;56" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="412;396;412" dur="5s" repeatCount="indefinite"/>
+  </rect>
 
-      <!-- Terminal Content -->
-      <text x="18" y="54" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635">$ <tspan fill="#e4e4e7">whoami</tspan></text>
-      <text x="18" y="72" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#22d3ee">→ ai_engineer &amp; fullstack_builder</text>
+  <text x="440" y="122" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="50" font-weight="800" fill="#0f172a" letter-spacing="-1.4" text-anchor="middle">Dhananjay Ranate</text>
 
-      <text x="18" y="96" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635">$ <tspan fill="#e4e4e7">focus --current</tspan></text>
-      <text x="18" y="114" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a1a1aa">→ [gen_ai, rag, agentic_ai, llms]</text>
+  <text x="440" y="150" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="15.5" font-weight="600" fill="#334155" text-anchor="middle" letter-spacing="0.2">AI Engineer  ·  Gen AI &amp; RAG  ·  Full-Stack Builder</text>
 
-      <text x="18" y="138" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635">$ <tspan fill="#e4e4e7">status --open</tspan></text>
-      <text x="18" y="138" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635" dx="122">✓ ready</text>
+  <text x="440" y="176" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="13" fill="#64748b" text-anchor="middle">"Engineering isn't just about code — it's crafting logic that breathes."</text>
 
-      <!-- Blinking Cursor -->
-      <rect x="195" y="128" width="7" height="12" fill="#22d3ee">
-        <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-
-    <!-- Bottom Kinetic Progress Line -->
-    <rect x="0" y="246" width="880" height="4" fill="#18181b"/>
-    <rect x="0" y="246" width="210" height="4" fill="url(#edge)">
-      <animate attributeName="x" values="-210;880" dur="4.2s" repeatCount="indefinite"/>
-    </rect>
+  <!-- Clean Soft-Tinted Minimal Pills -->
+  <g transform="translate(242, 196)">
+    <rect width="78" height="26" rx="13" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="39" y="16.8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Gen AI</text>
+  </g>
+  <g transform="translate(330, 196)">
+    <rect width="96" height="26" rx="13" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+    <text x="48" y="16.8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="middle">Agentic AI</text>
+  </g>
+  <g transform="translate(436, 196)">
+    <rect width="102" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="51" y="16.8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">RAG &amp; LLMs</text>
+  </g>
+  <g transform="translate(548, 196)">
+    <rect width="90" height="26" rx="13" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1"/>
+    <text x="45" y="16.8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600" fill="#6d28d9" text-anchor="middle">Full-Stack</text>
   </g>
 </svg>
