@@ -15,7 +15,7 @@
   <a href="https://dhananjay-ranate.onrender.com/">
     <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/dhananjay-ranate-4084563b9">
     <img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:dhananjayranate25@gmail.com">
