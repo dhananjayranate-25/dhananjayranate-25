@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- Animated Waving Hero Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,65:0d9488,100:4f46e5&height=230&section=header&text=Dhananjay%20Ranate&fontSize=58&fontColor=ffffff&fontAlignY=37&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Builder%20%E2%80%A2%20Computer%20Vision&descAlignY=60&descSize=19" alt="Dhananjay Ranate Banner" />
+<!-- Custom Animated Dark-Glass Hero Banner -->
+<img width="100%" src="assets/hero-banner.svg" alt="Dhananjay Ranate Hero Banner" />
+
+<br/>
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/dhananjayranate-25">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=1000&color=14B8A6&center=true&vCenter=true&width=900&lines=Engineering+isn't+just+about+code+%E2%80%94+it's+crafting+logic+that+breathes.;Building+Explainable+ML%2C+RAG+Pipelines+%26+LLM+Systems;Shipping+Offline-First+PWAs+%26+Modern+Full-Stack+Apps;Solving+Real-World+Problems+with+Computer+Vision+(YOLOv8)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2600&pause=950&color=14B8A6&center=true&vCenter=true&width=860&lines=Building+Gen+AI%2C+Agentic+AI+%26+RAG+Systems;Dual-LLM+Pipelines+%E2%80%A2+Explainable+ML+%E2%80%A2+FastAPI;Shipping+Offline-First+PWAs+%26+Modern+Full-Stack+Apps" alt="Typing SVG" />
 </a>
 
 <br/><br/>
