@@ -152,15 +152,6 @@ class DhananjayRanate:
 
 <br/>
 
-## 📊 Live GitHub Stats
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=dhananjayranate-25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=14b8a6&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhananjayranate-25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=14b8a6&text_color=e2e8f0" alt="Top Languages" />
-</div>
-
-<br/>
-
 <!-- Animated Footer Wave -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:0d9488,100:020617&height=120&section=footer&animation=twinkling&text=Thanks%20for%20visiting!%20Let's%20build%20something%20impactful.&fontSize=16&fontColor=ffffff&fontAlignY=70" alt="Footer Banner" />
