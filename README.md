@@ -52,106 +52,32 @@ class DhananjayRanate:
 
 <br/>
 
-## 🧭 What I Build — System View
-
-```text
-                ┌───────────────────────────────────────────────┐
-                │          dhananjayranate-25 · STACK           │
-                └───────────────────────┬───────────────────────┘
-                                        │
-        ┌───────────────────────────────┼───────────────────────────────┐
-        ▼                               ▼                               ▼
-┌───────────────────┐         ┌───────────────────┐         ┌───────────────────┐
-│   AI / ML / CV    │         │   FULL-STACK WEB  │         │  REAL-WORLD APPS  │
-│  ───────────────  │         │  ───────────────  │         │  ───────────────  │
-│  • Dual-LLM & RAG │         │  • React • Vite   │         │  • Offline PWAs   │
-│  • TreeSHAP / XAI │         │  • FastAPI • Flask│         │  • Civic-Tech CV  │
-│  • YOLOv8 • OpenCV│         │  • Node • Express │         │  • Multilingual   │
-│  • scikit-learn   │         │  • Mongo • SQLite │         │    (Marathi/EN+)  │
-└───────────────────┘         └───────────────────┘         └───────────────────┘
-```
-
-<br/>
-
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/dhananjayranate-25/Videomind-AI">VideoMind AI</a></h3>
-      <p><b>Watch Less. Understand Everything.</b><br/>
-      Transforms 15-hour YouTube videos into structured word-to-word notes in <b>15+ languages</b> (English, Marathi, Hindi & more) with <b>Dual-LLM auto-failover</b> (Gemini ↔ GPT-4o-mini), RAG chat & PDF/DOCX/Code ZIP export.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/RAG%20%2B%20LLMs-0d9488?style=flat-square"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧪 <a href="https://github.com/dhananjayranate-25/FoodSafe-AI">FoodSafe AI</a></h3>
-      <p><b>Explainable ML Food Safety Intelligence Platform.</b><br/>
-      Predicts and explains food safety risks with transparent AI insights powered by <b>scikit-learn</b> and <b>TreeSHAP</b>, served via a fast <b>FastAPI</b> backend and structured 9-table <b>SQLite3</b> database.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TreeSHAP-06B6D4?style=flat-square"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/dhananjayranate-25/Trip-Xpense">Trip Xpense</a></h3>
-      <p><b>Offline-First Travel Expense & Group Fund PWA.</b><br/>
-      Built with <b>integer-paise precision</b> for zero rounding errors, smart settlement engine, common fund adjustment, animated Aurora UI, and <b>Marathi / Devanagari-ready PDF</b> statements.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PDF%20Export-0d9488?style=flat-square"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/dhananjayranate-25/IntelRAG-AI-Powered-Corporate-Knowledge-Document-Analyzer">IntelRAG</a></h3>
-      <p><b>AI-Powered Corporate Knowledge & Document Analyzer.</b><br/>
-      Intelligent document ingestion and retrieval-augmented Q&A workspace combining a modern <b>React + Vite + Tailwind</b> frontend with <b>FastAPI</b> and <b>MongoDB</b>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✨ <a href="https://github.com/dhananjayranate-25/AuraVision-AI-Powered-Smart-Gallery-Cinematic-Event-Reels">AuraVision</a></h3>
-      <p><b>AI-Powered Smart Gallery & Cinematic Event Reels.</b><br/>
-      Automated event photo curation and reel generation platform built with <b>Python, FastAPI, React, Vite</b>, and <b>MongoDB</b>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚧 <a href="https://github.com/dhananjayranate-25/Smart-AI-Powered-Intelligent-Road-Pothole-Detection-And-Road-Repair-Monitoring-System">Smart Road Pothole Detection</a></h3>
-      <p><b>AI Road Pothole Detection & Repair Monitoring System.</b><br/>
-      Civic-tech computer vision platform using <b>YOLOv8</b> and <b>OpenCV</b> with a <b>Flask</b> backend and <b>SQLite</b> tracking dashboard for road maintenance.</p>
-      <p>
-        <img src="https://img.shields.io/badge/YOLOv8-FF8C00?style=flat-square"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <a href="https://github.com/dhananjayranate-25/Videomind-AI">
+    <img src="assets/project-videomind.svg" width="49%" alt="VideoMind AI" />
+  </a>
+  <a href="https://github.com/dhananjayranate-25/FoodSafe-AI">
+    <img src="assets/project-foodsafe.svg" width="49%" alt="FoodSafe AI" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/dhananjayranate-25/Trip-Xpense">
+    <img src="assets/project-tripxpense.svg" width="49%" alt="Trip Xpense" />
+  </a>
+  <a href="https://github.com/dhananjayranate-25/IntelRAG-AI-Powered-Corporate-Knowledge-Document-Analyzer">
+    <img src="assets/project-intelrag.svg" width="49%" alt="IntelRAG" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/dhananjayranate-25/AuraVision-AI-Powered-Smart-Gallery-Cinematic-Event-Reels">
+    <img src="assets/project-auravision.svg" width="49%" alt="AuraVision" />
+  </a>
+  <a href="https://github.com/dhananjayranate-25/Smart-AI-Powered-Intelligent-Road-Pothole-Detection-And-Road-Repair-Monitoring-System">
+    <img src="assets/project-pothole.svg" width="49%" alt="Road Pothole AI" />
+  </a>
+</p>
 
 <details>
 <summary><b>📂 More Projects (Click to expand)</b></summary>

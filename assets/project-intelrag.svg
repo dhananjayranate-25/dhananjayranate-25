@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="214" viewBox="0 0 440 214" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="440" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ec4899;#a855f7" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ec4899">
+        <animate attributeName="stop-color" values="#ec4899;#a855f7;#ec4899" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="rad3" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Card Shell with Animated Gradient Border -->
+  <rect x="1.5" y="1.5" width="437" height="211" rx="18" fill="url(#bg3)" stroke="url(#grad3)" stroke-width="1.6"/>
+  <rect x="2" y="2" width="436" height="210" rx="17" fill="url(#rad3)"/>
+
+  <!-- Subtle Animated Top Glider Bar -->
+  <rect x="26" y="1.5" width="90" height="3" rx="1.5" fill="url(#grad3)">
+    <animate attributeName="x" values="26;324;26" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Subtle Dot Matrix Pattern -->
+  <g fill="#94a3b8" fill-opacity="0.2">
+    <circle cx="386" cy="24" r="1.4"/><circle cx="398" cy="24" r="1.4"/><circle cx="410" cy="24" r="1.4"/>
+    <circle cx="386" cy="36" r="1.4"/><circle cx="398" cy="36" r="1.4"/><circle cx="410" cy="36" r="1.4"/>
+    <circle cx="386" cy="48" r="1.4"/><circle cx="398" cy="48" r="1.4"/><circle cx="410" cy="48" r="1.4"/>
+  </g>
+
+  <!-- Live Pulse Indicator & Category -->
+  <circle cx="31" cy="31" r="4" fill="#a855f7">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="43" y="35" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="700" fill="#a855f7" letter-spacing="1.2">04 // ENTERPRISE RAG</text>
+
+  <!-- Watermark Emblem -->
+  <text x="410" y="92" font-family="Segoe UI, sans-serif" font-size="44" font-weight="700" fill="#a855f7" fill-opacity="0.16" text-anchor="end">✦</text>
+
+  <!-- Title & Subtitle -->
+  <text x="26" y="74" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#f8fafc" letter-spacing="-0.3">IntelRAG</text>
+  <text x="26" y="96" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#a855f7">Corporate Knowledge &amp; Doc Analyzer.</text>
+
+  <!-- Description -->
+  <text x="26" y="124" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="12.5" fill="#cbd5e1">Semantic ingestion &amp; retrieval-augmented Q&amp;A</text>
+  <text x="26" y="143" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="12.5" fill="#cbd5e1">workspace powered by React, FastAPI &amp; MongoDB.</text>
+
+  <!-- Tech Stack Chips -->
+  <g transform="translate(26.0, 166)">
+    <rect width="70.3" height="24" rx="12" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="35.2" y="15.5" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0" text-anchor="middle">FastAPI</text>
+  </g>
+  <g transform="translate(104.3, 166)">
+    <rect width="56.5" height="24" rx="12" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="28.2" y="15.5" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0" text-anchor="middle">React</text>
+  </g>
+  <g transform="translate(168.8, 166)">
+    <rect width="77.2" height="24" rx="12" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="38.6" y="15.5" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0" text-anchor="middle">Tailwind</text>
+  </g>
+  <g transform="translate(254.0, 166)">
+    <rect width="70.3" height="24" rx="12" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="35.2" y="15.5" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0" text-anchor="middle">MongoDB</text>
+  </g>
+
+  <!-- Explore Arrow -->
+  <text x="414" y="183" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#a855f7" text-anchor="end">↗</text>
+</svg>
