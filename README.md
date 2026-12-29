@@ -54,6 +54,12 @@ class DhananjayRanate:
 
 <br/>
 
+<p align="center">
+  <img src="assets/profile-snapshot.svg" width="100%" alt="Dhananjay Ranate Profile Snapshot" />
+</p>
+
+<br/>
+
 ## 🚀 Featured Projects
 
 <p align="center">
@@ -148,6 +154,45 @@ class DhananjayRanate:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
+</div>
+
+<br/>
+
+## 🎬 Project Demo Spotlight
+
+<div align="center">
+  <a href="https://github.com/dhananjayranate-25/FoodSafe-AI">
+    <img src="https://raw.githubusercontent.com/dhananjayranate-25/FoodSafe-AI/main/assets/foodsafe_hero.gif" width="96%" alt="FoodSafe AI Live Demo Preview" />
+  </a>
+  <p><sub><b>FoodSafe AI</b> — Explainable ML Food Safety Intelligence Platform &nbsp;•&nbsp; <a href="https://github.com/dhananjayranate-25/Videomind-AI">VideoMind AI ↗</a> &nbsp;•&nbsp; <a href="https://github.com/dhananjayranate-25/Trip-Xpense">Trip Xpense ↗</a></sub></p>
+</div>
+
+<br/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhananjayranate-25/dhananjayranate-25/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhananjayranate-25/dhananjayranate-25/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dhananjayranate-25/dhananjayranate-25/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/connect-cta.svg" width="100%" alt="Let's build something impactful together" />
+  <br/><br/>
+  <a href="https://dhananjay-ranate.onrender.com/">
+    <img src="https://img.shields.io/badge/Visit%20Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Visit Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/dhananjay-ranate-4084563b9">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:dhananjayranate25@gmail.com">
+    <img src="https://img.shields.io/badge/Send%20an%20Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Send an Email" />
+  </a>
 </div>
 
 <br/>
