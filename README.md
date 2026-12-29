@@ -141,18 +141,6 @@ class DhananjayRanate:
 
 <br/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dhananjayranate-25&theme=tokyonight&hide_border=true&background=0f172a&ring=14b8a6&fire=38bdf8&currStreakLabel=14b8a6" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhananjayranate-25&bg_color=0f172a&color=e2e8f0&line=14b8a6&point=38bdf8&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
-
-<br/>
-
 <!-- Animated Footer Wave -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:0d9488,100:020617&height=120&section=footer&animation=twinkling&text=Thanks%20for%20visiting!%20Let's%20build%20something%20impactful.&fontSize=16&fontColor=ffffff&fontAlignY=70" alt="Footer Banner" />
