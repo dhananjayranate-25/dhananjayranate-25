@@ -1,141 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" fill="none">
   <defs>
-    <linearGradient id="hero-bg" x1="0" y1="0" x2="880" y2="248" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#020617"/>
-      <stop offset="50%" stop-color="#0a1226"/>
-      <stop offset="100%" stop-color="#111834"/>
-    </linearGradient>
-
-    <linearGradient id="hero-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#14b8a6">
-        <animate attributeName="stop-color" values="#14b8a6;#38bdf8;#818cf8;#14b8a6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#38bdf8">
-        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#14b8a6;#38bdf8" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#818cf8">
-        <animate attributeName="stop-color" values="#818cf8;#14b8a6;#38bdf8;#818cf8" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <linearGradient id="name-accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14b8a6"/>
-      <stop offset="50%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#a855f7"/>
-    </linearGradient>
-
-    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-
-    <clipPath id="hero-clip">
-      <rect x="2" y="2" width="876" height="244" rx="21"/>
+    <clipPath id="hclip">
+      <rect x="0" y="0" width="880" height="250" rx="14"/>
     </clipPath>
+    <linearGradient id="edge" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="term-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#0e0e12"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
   </defs>
 
-  <!-- Base Shell -->
-  <rect x="1.5" y="1.5" width="877" height="245" rx="22" fill="url(#hero-bg)" stroke="url(#hero-border)" stroke-width="1.8"/>
+  <g clip-path="url(#hclip)">
+    <!-- Matte Carbon Background -->
+    <rect width="880" height="250" fill="#09090b"/>
+    <rect width="880" height="250" fill="url(#dots)"/>
 
-  <!-- Clipped Background Details -->
-  <g clip-path="url(#hero-clip)">
-    <!-- Subtle Blueprint Grid -->
-    <rect x="0" y="0" width="880" height="248" fill="url(#grid)"/>
+    <!-- Editorial Diagonal Accent Slash (Subtle Architectural Shape) -->
+    <polygon points="500,0 880,0 880,250 430,250" fill="#111115"/>
+    <line x1="500" y1="0" x2="430" y2="250" stroke="#27272a" stroke-width="1"/>
 
-    <!-- Floating Aurora Orbs -->
-    <circle cx="170" cy="70" r="190" fill="url(#orb1)">
-      <animate attributeName="cx" values="170;260;170" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="70;110;70" dur="10s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="720" cy="180" r="210" fill="url(#orb2)">
-      <animate attributeName="cx" values="720;640;720" dur="12s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="180;120;180" dur="12s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Minimal Neural Constellation (Right Side) -->
-    <g stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.2">
-      <line x1="650" y1="78" x2="728" y2="56"/>
-      <line x1="728" y1="56" x2="808" y2="96"/>
-      <line x1="650" y1="78" x2="696" y2="148"/>
-      <line x1="696" y1="148" x2="778" y2="176"/>
-      <line x1="728" y1="56" x2="696" y2="148"/>
-      <line x1="808" y1="96" x2="778" y2="176"/>
-      <line x1="728" y1="56" x2="778" y2="176"/>
-      <line x1="808" y1="96" x2="848" y2="152"/>
-      <line x1="778" y1="176" x2="848" y2="152"/>
-    </g>
-    <g>
-      <circle cx="650" cy="78" r="4.5" fill="#14b8a6">
-        <animate attributeName="r" values="4;6;4" dur="3.4s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="728" cy="56" r="5" fill="#38bdf8">
-        <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="808" cy="96" r="4.5" fill="#818cf8">
-        <animate attributeName="r" values="4;6.5;4" dur="4s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="696" cy="148" r="4" fill="#38bdf8">
-        <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.1s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="778" cy="176" r="5.5" fill="#14b8a6">
-        <animate attributeName="r" values="4.5;6.5;4.5" dur="3.8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="848" cy="152" r="3.5" fill="#a855f7"/>
-    </g>
-
-    <!-- Animated Top Shimmer Bar -->
-    <rect x="44" y="1.5" width="140" height="3" rx="1.5" fill="url(#name-accent)">
-      <animate attributeName="x" values="44;696;44" dur="7s" repeatCount="indefinite"/>
+    <!-- Top Hairline Meta Bar -->
+    <line x1="0" y1="40" x2="880" y2="40" stroke="#27272a" stroke-width="1"/>
+    <rect x="34" y="15" width="7" height="7" fill="#a3e635">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
     </rect>
-  </g>
+    <text x="49" y="22.5" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a1a1aa" letter-spacing="1.6">PORTFOLIO.INDEX // 2026</text>
+    <text x="846" y="22.5" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#71717a" text-anchor="end" letter-spacing="1">IN · DHANANJAYRANATE-25</text>
 
-  <!-- Top Status Pill -->
-  <g transform="translate(48, 32)">
-    <rect width="232" height="26" rx="13" fill="#0f172a" fill-opacity="0.85" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="15" cy="13" r="4" fill="#10b981">
-      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="27" y="17" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" fill="#cbd5e1" letter-spacing="0.9">OPEN TO OPPORTUNITIES</text>
-  </g>
+    <!-- LEFT: Bold Stacked Editorial Name -->
+    <text x="34" y="112" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="56" font-weight="900" fill="#fafafa" letter-spacing="-2.2">Dhananjay</text>
+    <text x="34" y="166" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="56" font-weight="900" fill="#a1a1aa" letter-spacing="-2.2">Ranate<tspan fill="#a3e635">.</tspan></text>
 
-  <!-- Monospace Handle (Top Right) -->
-  <text x="832" y="49" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#64748b" text-anchor="end">@dhananjayranate-25</text>
+    <!-- Crisp Tagline -->
+    <line x1="36" y1="190" x2="66" y2="190" stroke="#22d3ee" stroke-width="2.5"/>
+    <text x="78" y="194.5" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#d4d4d8">Crafting logic that breathes.</text>
+    <text x="36" y="218" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#71717a" letter-spacing="0.8">GEN AI  /  AGENTIC AI  /  RAG  /  FULL-STACK</text>
 
-  <!-- Hero Name -->
-  <text x="48" y="122" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="-1">Dhananjay Ranate</text>
+    <!-- RIGHT: Live Animated Developer Terminal -->
+    <g transform="translate(504, 62)">
+      <!-- Terminal Outer Frame -->
+      <rect width="342" height="156" rx="10" fill="url(#term-fade)" stroke="#27272a" stroke-width="1.2"/>
+      <!-- Header Bar -->
+      <rect width="342" height="28" rx="10" fill="#18181b"/>
+      <rect y="18" width="342" height="10" fill="#18181b"/>
+      <line x1="0" y1="28" x2="342" y2="28" stroke="#27272a" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#ef4444" fill-opacity="0.85"/>
+      <circle cx="30" cy="14" r="4" fill="#f59e0b" fill-opacity="0.85"/>
+      <circle cx="44" cy="14" r="4" fill="#22c55e" fill-opacity="0.85"/>
+      <text x="171" y="17.5" font-family="JetBrains Mono, Consolas, monospace" font-size="10" fill="#71717a" text-anchor="middle">zsh — ~/dhananjay</text>
 
-  <!-- Gradient Accent Underline -->
-  <rect x="48" y="138" width="112" height="4" rx="2" fill="url(#name-accent)">
-    <animate attributeName="width" values="112;196;112" dur="5s" repeatCount="indefinite"/>
-  </rect>
+      <!-- Terminal Content -->
+      <text x="18" y="54" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635">$ <tspan fill="#e4e4e7">whoami</tspan></text>
+      <text x="18" y="72" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#22d3ee">→ ai_engineer &amp; fullstack_builder</text>
 
-  <!-- Tagline -->
-  <text x="48" y="168" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1">Engineering isn't just about code — it's crafting logic that breathes.</text>
+      <text x="18" y="96" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635">$ <tspan fill="#e4e4e7">focus --current</tspan></text>
+      <text x="18" y="114" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a1a1aa">→ [gen_ai, rag, agentic_ai, llms]</text>
 
-  <!-- Role Pills -->
-  <g transform="translate(48, 192)">
-    <rect width="84" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="42" y="18" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0" text-anchor="middle">Gen AI</text>
-  </g>
-  <g transform="translate(142, 192)">
-    <rect width="104" height="28" rx="14" fill="#1e293b" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="52" y="18" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0" text-anchor="middle">Agentic AI</text>
-  </g>
-  <g transform="translate(256, 192)">
-    <rect width="116" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="58" y="18" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0" text-anchor="middle">RAG &amp; LLMs</text>
-  </g>
-  <g transform="translate(382, 192)">
-    <rect width="104" height="28" rx="14" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="52" y="18" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#e2e8f0" text-anchor="middle">Full-Stack</text>
+      <text x="18" y="138" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635">$ <tspan fill="#e4e4e7">status --open</tspan></text>
+      <text x="18" y="138" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#a3e635" dx="122">✓ ready</text>
+
+      <!-- Blinking Cursor -->
+      <rect x="195" y="128" width="7" height="12" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Bottom Kinetic Progress Line -->
+    <rect x="0" y="246" width="880" height="4" fill="#18181b"/>
+    <rect x="0" y="246" width="210" height="4" fill="url(#edge)">
+      <animate attributeName="x" values="-210;880" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>
