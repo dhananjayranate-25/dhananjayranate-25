@@ -12,14 +12,16 @@
 
 <!-- Profile Metrics & Quick Badges -->
 <p align="center">
-  <a href="https://github.com/dhananjayranate-25?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-11%20Public%20Repos-0d9488?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
-  </a>
   <a href="https://github.com/dhananjayranate-25/MY-Personal-Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20Work-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=dhananjayranate-25&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/dhananjayranate-25?style=for-the-badge&color=10b981&logo=github&logoColor=white" alt="Followers" />
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dhananjayranate25@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=dhananjayranate-25&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <!-- Animated Gradient Divider -->
