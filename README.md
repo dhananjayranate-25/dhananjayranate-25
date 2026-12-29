@@ -12,7 +12,7 @@
 
 <!-- Profile Metrics & Quick Badges -->
 <p align="center">
-  <a href="https://github.com/dhananjayranate-25/MY-Personal-Portfolio">
+  <a href="https://dhananjay-ranate.onrender.com/">
     <img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/">
