@@ -114,12 +114,15 @@ class DhananjayRanate:
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**AI, ML & Computer Vision**  
+**AI, GenAI & Machine Learning**  
+![Gen AI](https://img.shields.io/badge/Gen%20AI-6366F1?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0D9488?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-0EA5E9?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)  
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-FF8C00?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 **Frontend & Backend**  
