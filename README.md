@@ -142,29 +142,6 @@ class DhananjayRanate:
 
 <br/>
 
-## 🎬 Project Demo Spotlight
-
-<div align="center">
-  <a href="https://github.com/dhananjayranate-25/FoodSafe-AI">
-    <img src="https://raw.githubusercontent.com/dhananjayranate-25/FoodSafe-AI/main/assets/foodsafe_hero.gif" width="96%" alt="FoodSafe AI Live Demo Preview" />
-  </a>
-  <p><sub><b>FoodSafe AI</b> — Explainable ML Food Safety Intelligence Platform &nbsp;•&nbsp; <a href="https://github.com/dhananjayranate-25/Videomind-AI">VideoMind AI ↗</a> &nbsp;•&nbsp; <a href="https://github.com/dhananjayranate-25/Trip-Xpense">Trip Xpense ↗</a></sub></p>
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhananjayranate-25/dhananjayranate-25/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhananjayranate-25/dhananjayranate-25/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dhananjayranate-25/dhananjayranate-25/output/github-snake.svg" width="100%" />
-  </picture>
-</div>
-
-<br/>
-
 <div align="center">
   <img src="assets/connect-cta.svg" width="100%" alt="Let's build something impactful together" />
   <br/><br/>
