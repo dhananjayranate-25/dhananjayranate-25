@@ -5,7 +5,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/dhananjayranate-25">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=1000&color=14B8A6&center=true&vCenter=true&width=820&lines=Engineering+isn't+just+about+code+%E2%80%94+it's+crafting+logic+that+breathes.;Building+Explainable+ML%2C+RAG+Pipelines+%26+LLM+Systems;Shipping+Offline-First+PWAs+%26+Modern+Full-Stack+Apps;Solving+Real-World+Problems+with+Computer+Vision+(YOLOv8)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=1000&color=14B8A6&center=true&vCenter=true&width=900&lines=Engineering+isn't+just+about+code+%E2%80%94+it's+crafting+logic+that+breathes.;Building+Explainable+ML%2C+RAG+Pipelines+%26+LLM+Systems;Shipping+Offline-First+PWAs+%26+Modern+Full-Stack+Apps;Solving+Real-World+Problems+with+Computer+Vision+(YOLOv8)" alt="Typing SVG" />
 </a>
 
 <br/><br/>
